@@ -1,0 +1,45 @@
+
+@import './base.css';
+
+:root {
+  font-family: Inter, Arial, sans-serif;
+  color: #172033;
+  background: #f8fafc;
+
+  --primary: #3157d5;
+  --primary-dark: #2444b3;
+  --text-primary: #172033;
+  --text-secondary: #64748b;
+  --surface: #ffffff;
+  --border: #e2e8f0;
+  --page-background: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#app {
+  min-height: 100vh;
+}
