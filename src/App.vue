@@ -2,7 +2,7 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 
-const API_URL = 'https://classhub-backend-zsp9.onrender.com'
+const API_URL = 'https://m01042837-after-school.onrender.com'
 
 const lessons = ref([])
 const cart = ref([])
